@@ -1,0 +1,17 @@
+fruits = ["Mango", "Apple", "Banana", "Orange"]
+print("Original list:", fruits)
+print("First element:", fruits[0])
+print("Last element:", fruits[-1])
+fruits.append("Grapes")
+print("After append:", fruits)
+fruits.insert(1, "Pineapple")
+print("After insert:", fruits)
+fruits[0] = "Watermelon"
+print("After updating first element:", fruits)
+fruits.remove("Banana")
+print("After removing Banana:", fruits)
+removed_item = fruits.pop()
+print("Popped item:", removed_item)
+print("After pop:", fruits)
+fruits.sort()
+print("Sorted list:", fruits)
